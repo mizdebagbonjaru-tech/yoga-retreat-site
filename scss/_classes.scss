@@ -1,0 +1,17 @@
+.classes {
+  background-color: $color-sand;
+
+  h2 {
+    color: $color-forest;
+    font-weight: 700;
+  }
+
+  .card {
+    border: none;
+
+    .card-title {
+      color: $color-forest;
+      font-weight: 600;
+    }
+  }
+}

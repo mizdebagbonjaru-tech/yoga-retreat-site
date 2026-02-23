@@ -1,0 +1,30 @@
+.pricing {
+  background-color: $color-cream;
+
+  h2 {
+    color: $color-forest;
+    font-weight: 700;
+  }
+
+  .card {
+    border: none;
+    background-color: $color-sand;
+    transition: transform 0.2s ease;
+
+    &:hover {
+      transform: translateY(-5px);
+    }
+
+    .price {
+      font-size: 2rem;
+      font-weight: 700;
+      color: $color-forest;
+    }
+  }
+
+  .featured {
+    background-color: $color-gold;
+    color: $color-forest;
+    border: 2px solid $color-forest;
+  }
+}

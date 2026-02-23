@@ -1,0 +1,21 @@
+
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: $color-cream;
+  color: $color-forest;
+  margin: 0;
+  padding: 0;
+}
+
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  color: $color-forest;
+}
+
+
+.section-title {
+  text-align: center;
+  margin-bottom: 3rem;
+}

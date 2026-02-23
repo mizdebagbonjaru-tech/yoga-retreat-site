@@ -1,0 +1,22 @@
+.contact {
+  background-color: $color-sand;
+
+  h2 {
+    color: $color-forest;
+    font-weight: 700;
+  }
+
+  p {
+    font-size: 1.1rem;
+    color: $color-forest;
+  }
+
+  .form-control {
+    border-radius: 8px;
+    border: 1px solid $color-forest;
+  }
+
+  button {
+    font-weight: 600;
+  }
+}

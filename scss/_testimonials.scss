@@ -1,0 +1,20 @@
+.testimonials {
+  background-color: $color-sand;
+
+  h2 {
+    color: $color-forest;
+    font-weight: 700;
+  }
+
+  .testimonial-text {
+    max-width: 600px;
+    font-size: 1.2rem;
+    line-height: 1.7;
+    color: $color-forest;
+  }
+
+  h5 {
+    color: $color-forest;
+    font-weight: 600;
+  }
+}

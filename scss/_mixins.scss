@@ -1,0 +1,26 @@
+@mixin section-padding {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+
+@mixin section-padding {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+
+@mixin responsive-text($size-sm, $size-md) {
+  font-size: $size-sm;
+
+  @media (min-width: 768px) {
+    font-size: $size-md;
+  }
+}
+
+
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
